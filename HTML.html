@@ -1,0 +1,168 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML CODES</title>
+    
+   </head>
+<body>
+    <h1>JavaScript  HTML Events</h1>
+    <h2>JavaScript onclick attribute</h2>
+    <button onclick="document.getElementById('demo').innerHTML=Date()">The time is? </button>
+     <p id="demo"></p>
+
+     <button onclick="document.getElementById('demo').innerHTML=77"> 2+2</button>
+    <div> <button onclick="this.innerHTML= 34">2+2</button></div>
+    <div> <button onclick="this.innerHTML= `UncleTY`">Who teaches you programming languages?</button></div>
+    <div> <button onclick="this.innerHTML= `Napoli`">Who did Manchester City beat last?</button></div>
+    <div id="answer"> <button onclick="document.getElementById('answer').innerHTML='A city fan'">Which club do i support</button></div>
+    
+    <input type="number" id="num1">
+    <input type="number" id="num2">
+    <button onclick="calculate()">Add</button>
+    <div id="demo"></div>
+    <script>
+     function calculate(){
+const val1 =parseFloat(document.getElementById("num1").value);
+const val2 =parseFloat(document.getElementById("num2").value);
+const sum= val1 + val2;
+document.getElementById('demo').innerHTML= "Result=" + sum;
+   }
+</script>
+
+</body>
+</html> -->
+
+// <!-- <!DOCTYPE html>
+// <html>
+// <head>
+//   <style>
+//     body {
+//   <div id="answer" class="answer"></div>
+//       font-family: Arial, sans-serif;
+//       padding: 20px;
+//       background-color: #f4f4f4;
+//     }
+
+//     .question {
+//       font-size: 24px;
+//       margin-bottom: 20px;
+//     }
+
+//     .options button {
+//       margin: 10px;
+//       padding: 10px 20px;
+//       font-size: 16px;
+//       cursor: pointer;
+//       border: none;
+//       border-radius: 5px;
+//       background-color: #007BFF;
+//       color: white;
+//       transition: background-color 0.3s ease;
+//     }
+
+//     .options button:hover {
+//       background-color: #0056b3;
+//     }
+
+//     .answer {
+//       margin-top: 30px;
+//       font-size: 20px;
+//       color: green;
+//       font-weight: bold;
+//     }
+//   </style>
+// </head>
+// <body>
+
+//   <div class="question">Which club do I support?</div>
+
+//   <div class="options">
+//     <button onclick="showAnswer('A City fan! 💙')">Manchester City</button>
+//     <button onclick="showAnswer('A United fan! 🔴')">Manchester United</button>
+//     <button onclick="showAnswer('A Chelsea fan! 🔵')">Chelsea</button>
+//     <button onclick="showAnswer('A Liverpool fan! ❤️')">Liverpool</button>
+//   </div> -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <div>
+<div><input type="text" id="Name"></div>
+<div><input type="text" id="Age"></div>
+<div><input type="text" id="SkinColor" placeholder="Enter skin color"></div>
+<div id="answer"></div>
+
+ <script>
+     function Man (name, age, skinColor){
+          this.name = name;
+          this.age = age;
+          this.skinColor = skinColor;
+          
+     }
+
+
+
+const newPersonAge = ()=> {
+     const name =document.getElementById("Name").value
+     const age  = document.getElementById("Age").value
+     const color = document.getElementById("SkinColor").value
+
+          const newPerson = new Man(name, age, color );
+          console.log( newPerson.name,newPerson.age,newPerson.skinColor)
+
+    document.getElementById('answer').innerHTML= `${newPerson.name} ${newPerson.age} ${newPerson.skinColor}`; 
+
+}
+
+ </script>
+ <div><input type="text" name="Name" id="Name"></div>
+ <div><input type="text" name="Age" id="Age"></div>
+ <div><input type="text" name="SkinColor" id="SkinColor"></div>
+ <div id="answer"></div>
+ <button onclick="newPersonAge()"> Persons detail </button>
+</div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <div>
+          <div>
+               <input type="text" id="AgentsName" placeholder="Enter your name">
+               <input type="text" id="Age" placeholder="Enter your age">
+               <input type="text" id="Occupation" placeholder="Enter your occupation please">
+          </div>
+          <div id="answer"></div>
+
+          <button onclick="MoiPerson()">Agents Detail</button>
+     </div>
+     <script>
+          function  MoiPerson (){
+const AgentsName = document.getElementById("AgentsName").value;
+const Age = document.getElementById("Age").value;
+const Occupation = document.getElementById("Occupation").value;
+
+document.getElementById("answer").innerHTML=`Name:${AgentsName}, Age:${Age}, Occupation:${Occupation}`; 
+          }
+     </script>
+</body>
+</html>
+
+
+
+
