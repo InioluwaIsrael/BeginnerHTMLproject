@@ -386,8 +386,8 @@ if (i %3 === 0 && i %5 === 0){console.log("Fizzbuzz");}
 // else {console.log("You are not")}
 // }
 
-// const test = "ini"
-// if (isPalindrome(test)){
-//     console.log("You are a palindrome");
-// }
-// else{console.log("You are not a palindrome");}
+const test = "ini"
+if (isPalindrome(test)){
+    console.log("You are a palindrome");
+}
+else{console.log("You are not a palindrome");}
